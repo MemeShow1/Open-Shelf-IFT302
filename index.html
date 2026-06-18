@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenShelf — Dev Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo-box"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+  <div class="logo-text"><h1>OpenShelf</h1><p>Developer learning library</p></div>
+</header>
+<div class="toolbar">
+  <div class="sw">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" id="q" placeholder="Search documents…" oninput="go()">
+  </div>
+  <select id="cat" onchange="go()">
+    <option value="">All categories</option>
+    <option>JavaScript</option>
+    <option>Database</option>
+    <option>Web Application Protocols</option> 
+    <option>Internet & PHP</option> 
+  </select>
+  <div class="cnt" id="cnt"></div>
+</div>
+<main class="grid" id="grid"></main>
+<footer>5 documents · PDF · Free download</footer>
+
+  <script src="script-fixed.js"></script>
+</body>
+</html>
