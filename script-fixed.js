@@ -44,15 +44,48 @@ const books = [
     b64: 'JVBERi0xLjQKJQ=='
   },
   {
-    id: 'History of the Internet,PHP,MVC Framework',
+    id: 'Internet,PHP,MVC Framework',
     title: 'History of the Internet,PHP,MVC Framework',
     sub: 'From ARPANET to the World Wide Web,PHP basics, and MVC architecture',
-    cat: 'Internet & ',
+    cat: 'Internet & PHP',
     pages: '71',
     bg: '#14248a',
     tc: 'tc2',
     emoji: '🧠',
     b64: 'JVBERi0xLjcKCjQ=='
+  },
+  {
+    id: "Building Modern Web Application using Angular",
+    title: "Building Modern Web Application using Angular",
+    sub: "Introduction to Angular, its architecture, and building a simple web application",
+    cat: "Web Application Protocols",
+    pages: "20",
+    bg: "#0b5858",
+    tc: "tc3",
+    emoji: "⚛️",
+    b64: "JVBERi0xLjQKJQ=="
+  },
+  {
+    id: "Web Aplication Development",
+    title: "Web Aplication Development",
+    sub: "Overview of web application development, including front-end and back-end technologies",
+    cat: "Web Application Protocols",
+    pages: "25",
+    bg: "#470808",
+    tc: "tc4",
+    emoji: "🌐",
+    b64: "JVBERi0xLjQKJQ=="
+  },
+  {
+    id: "Web Development Training",
+    title: "Web Development Training",
+    sub: "Comprehensive training on web development, covering HTML, CSS, JavaScript, and popular frameworks",
+    cat: "Web Application Protocols",
+    pages: "30",
+    bg: "#14248a",
+    tc: "tc5",
+    emoji: "💻",
+    b64: "JVBERi0xLjQKJQ=="
   }
 ];
 
